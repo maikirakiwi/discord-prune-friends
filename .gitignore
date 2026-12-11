@@ -1,0 +1,16 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Discord scan database, SQLite sidecars, and migration files
+/dm-scans.sqlite3
+/dm-scans.sqlite3-*
+/.dm-scans.sqlite3.*
+
+# macOS metadata
+.DS_Store
